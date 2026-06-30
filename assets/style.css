@@ -1,0 +1,357 @@
+/* ===========================================================
+   EcoVision AI
+   Professional Dashboard Theme
+=========================================================== */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html,
+body,
+[class*="css"] {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===========================================================
+Background
+=========================================================== */
+
+.stApp{
+    background: linear-gradient(
+        135deg,
+        #07111f,
+        #0f1d34,
+        #12284b
+    );
+    color:white;
+}
+
+/* Hide Streamlit Branding */
+
+#MainMenu{
+    visibility:hidden;
+}
+
+footer{
+    visibility:hidden;
+}
+
+header{
+    visibility:hidden;
+}
+
+/* ===========================================================
+Sidebar
+=========================================================== */
+
+section[data-testid="stSidebar"]{
+
+    background: rgba(10,20,35,0.95);
+
+    border-right:1px solid rgba(255,255,255,0.08);
+
+}
+
+section[data-testid="stSidebar"] *{
+    color:white;
+}
+
+/* ===========================================================
+Glass Cards
+=========================================================== */
+
+.glass-card{
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    border-radius:22px;
+
+    padding:24px;
+
+    margin-bottom:18px;
+
+    box-shadow:
+
+        0 10px 30px rgba(0,0,0,0.25);
+
+}
+
+/* ===========================================================
+Title
+=========================================================== */
+
+.main-title{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    color:white;
+
+    margin-bottom:5px;
+
+}
+
+.subtitle{
+
+    font-size:17px;
+
+    color:#b8c7d9;
+
+    margin-bottom:25px;
+
+}
+
+/* ===========================================================
+Metric Cards
+=========================================================== */
+
+.metric-card{
+
+    background:rgba(255,255,255,0.07);
+
+    border-radius:18px;
+
+    padding:18px;
+
+    text-align:center;
+
+    transition:0.3s;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+}
+
+.metric-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 25px rgba(0,0,0,0.30);
+
+}
+
+.metric-title{
+
+    color:#d5dbe7;
+
+    font-size:14px;
+
+}
+
+.metric-value{
+
+    font-size:32px;
+
+    font-weight:bold;
+
+    color:#4ade80;
+
+    margin-top:10px;
+
+}
+
+/* ===========================================================
+Buttons
+=========================================================== */
+
+.stButton>button{
+
+    width:100%;
+
+    background:#16a34a;
+
+    color:white;
+
+    border-radius:12px;
+
+    border:none;
+
+    font-weight:600;
+
+    padding:12px;
+
+    transition:0.3s;
+
+}
+
+.stButton>button:hover{
+
+    background:#22c55e;
+
+    transform:scale(1.02);
+
+}
+
+/* ===========================================================
+Input Boxes
+=========================================================== */
+
+.stNumberInput input{
+
+    background:#17253d;
+
+    color:white;
+
+}
+
+.stTextInput input{
+
+    background:#17253d;
+
+    color:white;
+
+}
+
+.stSelectbox{
+
+    color:white;
+
+}
+
+/* ===========================================================
+Dataframe
+=========================================================== */
+
+[data-testid="stDataFrame"]{
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+}
+
+/* ===========================================================
+Success
+=========================================================== */
+
+.success-box{
+
+    background:#14532d;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    color:white;
+
+    margin-top:10px;
+
+}
+
+/* ===========================================================
+Warning
+=========================================================== */
+
+.warning-box{
+
+    background:#78350f;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    color:white;
+
+}
+
+/* ===========================================================
+Danger
+=========================================================== */
+
+.danger-box{
+
+    background:#7f1d1d;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    color:white;
+
+}
+
+/* ===========================================================
+Recommendation Cards
+=========================================================== */
+
+.recommend-card{
+
+    background:rgba(255,255,255,0.06);
+
+    border-left:5px solid #22c55e;
+
+    border-radius:15px;
+
+    padding:16px;
+
+    margin-bottom:12px;
+
+}
+
+/* ===========================================================
+Scrollbar
+=========================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#22c55e;
+
+    border-radius:50px;
+
+}
+
+/* ===========================================================
+Footer
+=========================================================== */
+
+.footer{
+
+    text-align:center;
+
+    margin-top:40px;
+
+    color:#aab7c8;
+
+    font-size:13px;
+
+}
+
+/* ===========================================================
+Animation
+=========================================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(15px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.fade-in{
+
+    animation:fadeIn .8s ease-in-out;
+
+}
